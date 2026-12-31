@@ -1,5 +1,11 @@
 # Google Search Node.js
 
+
+> [!WARNING]
+> This package is **deprecated** in favor of [serpapi-javascript](https://github.com/serpapi/serpapi-javascript).
+> We recommend migrating to the newer implementation to ensure continued support and access to the latest features and improvements.
+
+
 [![npm version](https://badge.fury.io/js/google-search-results-nodejs.svg)](https://badge.fury.io/js/google-search-results-nodejs)
 ![test](https://github.com/serpapi/google-search-results-nodejs/workflows/test/badge.svg)
 
